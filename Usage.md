@@ -1,5 +1,3 @@
-# Usage
-
 The basic usage of FlippyJS is through the `flip(...)` function. This function takes three parameters:
 
 1. `{String|HTMLElement|Array<HTMLElement>} elements` - The elements to animate
