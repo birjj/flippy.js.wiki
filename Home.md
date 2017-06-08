@@ -1,1 +1,3 @@
-Welcome to the flippy.js wiki!
+- [[Importing]]
+- [[Usage]]
+- [[Advanced Usage]]
