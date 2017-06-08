@@ -1,5 +1,3 @@
-# Advanced Usage
-
 FlippyJS also exposes the class `FLIPElement`, which is used internally to represent elements in animations. Should you wish finer control over your animation, this class can be used.
 
 The `FLIPElement` constructor takes two parameters:
