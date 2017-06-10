@@ -1,3 +1,4 @@
 - [[Importing]]
 - [[Usage]]
 - [[Advanced Usage]]
+- [[Gotchas]]
