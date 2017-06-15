@@ -6,6 +6,8 @@ The basic usage of FlippyJS is through the `flip(...)` function. This function t
 
 If `elements` is a `String`, it will be passed to `document.querySelectorAll` to get a list of elements.
 
+All elements will be given the `animatingClass` when they are animated, and the `scalingClass` if their size changes - this is useful to avoid having your content look stretched (for example, [our demos](https://birjolaxew.github.io/flippy.js/demos) hide the text content of modules when the `scalingClass` is applied).
+
 The function returns a `Promise` which resolves once the animation is finished. If you would rather use a callback, set `options.callback`.
 
 ## Options
