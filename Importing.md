@@ -7,21 +7,21 @@ Two things are exported:
 ## AMD
 
 ```javascript
-define(["flip"], (flip)=>{
-    let FLIPElement = flip.FLIPElement;
+define(["flippy.js"], (flip)=>{
+    const FLIPElement = flip.FLIPElement;
 });
 ```
 
 ## CommonJS
 
 ```javascript
-let flip = require("flip");
-let FLIPElement = require("flip").FLIPElement;
+const flip = require("flippy.js");
+const FLIPElement = require("flippy.js").FLIPElement;
 ```
 
 ## <script>
 
 ```javascript
 // flip is already defined as a global
-let FLIPElement = flip.FLIPElement.
+const FLIPElement = flip.FLIPElement.
 ```
