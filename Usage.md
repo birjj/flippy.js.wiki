@@ -29,7 +29,7 @@ No options are required, and will simply fall back to the defaults if not given.
 # Example
 
 ```javascript
-let container = document.getElementsById("container");
+const container = document.getElementsById("container");
 flip(
   Array.from(container.children),
   ()=>{
