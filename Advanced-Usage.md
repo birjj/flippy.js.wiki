@@ -20,8 +20,8 @@ Method | Description
 # Example
 
 ```javascript
-let elm = document.getElementById("flip-elm");
-let $elm = new flip.FLIPElement(elm);
+const elm = document.getElementById("flip-elm");
+const $elm = new flip.FLIPElement(elm);
 
 $elm.first();
 elm.style.left = "50px";
